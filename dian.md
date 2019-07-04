@@ -1,0 +1,2 @@
+En: day
+Fr: jour
