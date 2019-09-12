@@ -8,7 +8,7 @@ zh: 天，日，日子
 
 ---
 
-_Mos labot dian post dian._
+_Mos labot dian pos dian._
 
 _en: We work day after day._
 
