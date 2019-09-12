@@ -4,12 +4,11 @@ fr: jour
 
 zh: 天，日，日子
 
-***
 
-Mos labot dian post dian.
+_Mos labot dian post dian._
 
-en: We work day after day.
+_en: We work day after day._
 
-fr: Nous travaillons jour après jour.
+_fr: Nous travaillons jour après jour._
 
-zh: 我们日复一日地工作。
+_zh: 我们日复一日地工作。_
