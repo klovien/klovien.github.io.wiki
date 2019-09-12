@@ -1,3 +1,3 @@
-En: day
+en: day
 
-Fr: jour
+fr: jour
