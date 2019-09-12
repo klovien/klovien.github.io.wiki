@@ -4,7 +4,7 @@ fr: jour
 
 zh: 天，日，日子
 
-<day|date|tian>
+< day | date | tian >
 
 ---
 
