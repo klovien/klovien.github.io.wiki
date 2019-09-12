@@ -1,3 +1,5 @@
+<day|date|tian>
+
 en: day
 
 fr: jour
