@@ -1,10 +1,10 @@
-<day|date|tian>
-
 en: day
 
 fr: jour
 
 zh: 天，日，日子
+
+<day|date|tian>
 
 ---
 
