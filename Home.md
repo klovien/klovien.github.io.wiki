@@ -1,6 +1,10 @@
-### Klovien Wiki 
+### Klovien Wiki Dictionary
 
 Welcome to Klovien Wiki Dictionary！You may add or modify the vocabulary items.
+
+### Klovien Wiki Dictionnaire
+
+Bienvenue dans le dictionnaire Wiki Klovien！ Vous pouvez ajouter ou modifier des éléments de vocabulaire.
 
 ### 三叶草国际语维基词典
 
